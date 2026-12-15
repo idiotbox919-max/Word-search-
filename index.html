@@ -10,7 +10,6 @@
       --bg: #f4f6f9;
       --card: #ffffff;
       --text: #1e293b;
-      --muted: #64748b;
       --primary: #2563eb;
       --primary-dark: #1d4ed8;
       --border: #cbd5e1;
@@ -18,82 +17,46 @@
       --ok-text: #166534;
       --warn-bg: #fef3c7;
       --warn-text: #92400e;
-      --highlight: #fde68a;
     }
 
     * { box-sizing: border-box; }
 
     body {
       margin: 0;
-      padding: 16px;
+      padding: 14px;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       background: var(--bg);
       color: var(--text);
       line-height: 1.4;
     }
 
-    .container {
-      max-width: 720px;
-      margin: 0 auto;
-    }
-
-    h1 {
-      font-size: 1.4rem;
-      margin: 0 0 14px;
-      text-align: center;
-    }
+    .container { max-width: 720px; margin: 0 auto; }
+    h1 { font-size: 1.35rem; margin: 0 0 12px; text-align: center; }
 
     .card {
       background: var(--card);
       border-radius: 12px;
-      padding: 16px;
-      margin-bottom: 16px;
+      padding: 14px;
+      margin-bottom: 14px;
       box-shadow: 0 1px 4px rgba(0,0,0,0.08);
     }
 
-    label {
-      display: block;
-      font-weight: 600;
-      font-size: 0.9rem;
-      margin-bottom: 6px;
-    }
+    label { display: block; font-weight: 600; font-size: 0.9rem; margin-bottom: 5px; }
 
-    /* 16px font prevents iOS Safari/Chrome from auto-zooming on focus */
     input[type="text"], textarea, select {
       width: 100%;
       font-size: 16px;
-      padding: 10px 12px;
+      padding: 9px 11px;
       border: 1px solid var(--border);
       border-radius: 8px;
       font-family: inherit;
-      margin-bottom: 12px;
+      margin-bottom: 10px;
       background: #fff;
     }
 
-    textarea {
-      min-height: 92px;
-      resize: vertical;
-    }
+    textarea { min-height: 84px; resize: vertical; }
 
-    .row {
-      display: flex;
-      gap: 10px;
-      flex-wrap: wrap;
-      margin-bottom: 12px;
-    }
-
-    .col {
-      flex: 1;
-      min-width: 140px;
-    }
-
-    .presets {
-      display: flex;
-      gap: 8px;
-      margin-bottom: 10px;
-      flex-wrap: wrap;
-    }
-
+    .presets { display: flex; gap: 8px; margin-bottom: 10px; flex-wrap: wrap; }
     .preset-btn {
       flex: 1;
       min-width: 90px;
@@ -106,35 +69,17 @@
       cursor: pointer;
       color: var(--text);
     }
-
-    .preset-btn.active {
-      background: #eff6ff;
-      border-color: var(--primary);
-      color: var(--primary);
-    }
+    .preset-btn.active { background: #eff6ff; border-color: var(--primary); color: var(--primary); }
 
     .checks {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
       gap: 8px;
-      margin-bottom: 14px;
+      margin-bottom: 12px;
       font-size: 0.9rem;
     }
-
-    .checks label {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      font-weight: 500;
-      margin: 0;
-      cursor: pointer;
-    }
-
-    .checks input[type="checkbox"] {
-      width: 18px;
-      height: 18px;
-      accent-color: var(--primary);
-    }
+    .checks label { display: flex; align-items: center; gap: 8px; font-weight: 500; margin: 0; }
+    .checks input[type="checkbox"] { width: 18px; height: 18px; accent-color: var(--primary); }
 
     .btn {
       width: 100%;
@@ -144,52 +89,28 @@
       font-size: 1rem;
       font-weight: 600;
       cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
     }
-
-    .btn-primary {
-      background: var(--primary);
-      color: #fff;
-    }
-
+    .btn-primary { background: var(--primary); color: #fff; }
     .btn-primary:active { background: var(--primary-dark); }
+    .btn-secondary { background: #e2e8f0; color: var(--text); }
 
-    .btn-secondary {
-      background: #e2e8f0;
-      color: var(--text);
-    }
-
-    .btn-row {
-      display: flex;
-      gap: 10px;
-      margin-top: 10px;
-      flex-wrap: wrap;
-    }
-
-    .btn-row .btn {
-      flex: 1;
-      min-width: 150px;
-    }
+    .btn-row { display: flex; gap: 10px; margin-top: 12px; flex-wrap: wrap; }
+    .btn-row .btn { flex: 1; min-width: 145px; }
 
     .status {
-      padding: 10px 12px;
+      padding: 9px 12px;
       border-radius: 8px;
-      font-size: 0.9rem;
+      font-size: 0.88rem;
       font-weight: 600;
-      margin-bottom: 12px;
+      margin-bottom: 10px;
       display: flex;
       justify-content: space-between;
       align-items: center;
       flex-wrap: wrap;
       gap: 8px;
     }
-
     .status.ok { background: var(--ok-bg); color: var(--ok-text); }
     .status.warn { background: var(--warn-bg); color: var(--warn-text); }
-
     .status button {
       background: #92400e;
       color: #fff;
@@ -201,58 +122,12 @@
       cursor: pointer;
     }
 
-    .grid-wrap {
-      overflow-x: auto;
-      display: flex;
-      justify-content: center;
-      margin: 10px 0 14px;
-    }
-
-    table.puzzle-grid {
-      border-collapse: collapse;
-      border: 2px solid #1e293b;
-      user-select: none;
-    }
-
-    table.puzzle-grid td {
-      width: 26px;
-      height: 26px;
-      text-align: center;
-      vertical-align: middle;
-      font-family: "Courier New", Courier, monospace;
-      font-weight: 700;
-      font-size: 15px;
-      border: 1px solid #e2e8f0;
-      padding: 0;
-    }
-
-    table.puzzle-grid.show-key td.sol {
-      background: var(--highlight);
-      color: #000;
-    }
-
-    .word-bank {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
-      gap: 6px 12px;
-      font-size: 0.9rem;
-      font-weight: 600;
-      padding-top: 8px;
-      border-top: 1px solid var(--border);
-    }
-
-    .word-bank span.missing {
-      text-decoration: line-through;
-      color: #dc2626;
-    }
-
     .toggle-bar {
       display: flex;
       justify-content: space-between;
       align-items: center;
       margin-bottom: 10px;
       gap: 8px;
-      flex-wrap: wrap;
     }
 
     .small-btn {
@@ -264,6 +139,61 @@
       font-weight: 600;
       cursor: pointer;
     }
+
+    .grid-wrap {
+      overflow-x: auto;
+      display: flex;
+      justify-content: center;
+      margin: 8px 0 12px;
+    }
+
+    .grid-stage {
+      position: relative;
+      display: inline-block;
+    }
+
+    table.puzzle-grid {
+      border-collapse: collapse;
+      border: 2px solid #1e293b;
+      user-select: none;
+      background: #fff;
+    }
+
+    table.puzzle-grid td {
+      width: 25px;
+      height: 25px;
+      text-align: center;
+      vertical-align: middle;
+      font-family: "Courier New", Courier, monospace;
+      font-weight: 700;
+      font-size: 14px;
+      border: 1px solid #e2e8f0;
+      padding: 0;
+    }
+
+    svg.key-overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+    }
+
+    .word-bank {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 5px 8px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+    }
+
+    .word-bank span.missing {
+      text-decoration: line-through;
+      color: #dc2626;
+    }
   </style>
 </head>
 <body>
@@ -272,26 +202,21 @@
 
     <div class="card">
       <label for="titleInput">Puzzle Title</label>
-      <input type="text" id="titleInput" value="Adventure & Outdoors" placeholder="e.g. Jurassic Fossils" />
+      <input type="text" id="titleInput" value="Adventure & Outdoors" />
 
       <label for="wordsInput">Word List (comma or new-line separated)</label>
-      <textarea id="wordsInput" placeholder="Paste words here...">MOUNTAIN, COMPASS, TRAIL, SUMMIT, GLACIER, CANYON, FOREST, VALLEY, RAPIDS, SHELTER, TORCH, MAP</textarea>
+      <textarea id="wordsInput">MOUNTAIN, COMPASS, TRAIL, SUMMIT, GLACIER, CANYON, FOREST, VALLEY, RAPIDS, SHELTER, TORCH, MAP</textarea>
 
-      <div class="row">
-        <div class="col">
-          <label for="sizeSelect">Grid Size</label>
-          <select id="sizeSelect">
-            <option value="auto" selected>Auto-fit to words</option>
-            <option value="10">10 × 10 (Junior)</option>
-            <option value="12">12 × 12 (Easy)</option>
-            <option value="14">14 × 14 (Standard)</option>
-            <option value="16">16 × 16 (Medium)</option>
-            <option value="18">18 × 18 (Large)</option>
-            <option value="20">20 × 20 (Challenge)</option>
-            <option value="22">22 × 22 (Expert)</option>
-          </select>
-        </div>
-      </div>
+      <label for="sizeSelect">Grid Size</label>
+      <select id="sizeSelect">
+        <option value="auto" selected>Auto-fit (Recommended spacing)</option>
+        <option value="12">12 × 12 (Easy)</option>
+        <option value="14">14 × 14 (Standard)</option>
+        <option value="16">16 × 16 (Medium)</option>
+        <option value="18">18 × 18 (Large)</option>
+        <option value="20">20 × 20 (Challenge)</option>
+        <option value="22">22 × 22 (Expert)</option>
+      </select>
 
       <label>Allowed Directions</label>
       <div class="presets">
@@ -319,7 +244,10 @@
       </div>
 
       <div class="grid-wrap">
-        <table class="puzzle-grid" id="puzzleTable"></table>
+        <div class="grid-stage" id="gridStage">
+          <table class="puzzle-grid" id="puzzleTable"></table>
+          <svg class="key-overlay" id="keyOverlay"></svg>
+        </div>
       </div>
 
       <div class="word-bank" id="wordBank"></div>
@@ -334,6 +262,16 @@
   <script>
     let currentState = null;
     let showKey = false;
+
+    const LOOP_COLORS = [
+      '#2563eb', '#dc2626', '#059669', '#d97706',
+      '#7c3aed', '#db2777', '#0891b2', '#4f46e5'
+    ];
+
+    const LOOP_RGB = [
+      [37, 99, 235], [220, 38, 38], [5, 150, 105], [217, 119, 6],
+      [124, 58, 237], [219, 39, 119], [8, 145, 178], [79, 70, 229]
+    ];
 
     function applyPreset(level, btn) {
       document.querySelectorAll('.preset-btn').forEach(b => b.classList.remove('active'));
@@ -379,8 +317,8 @@
     function computeAutoSize(words) {
       const maxLen = words.reduce((m, w) => Math.max(m, w.length), 8);
       const totalChars = words.reduce((s, w) => s + w.length, 0);
-      const areaBased = Math.ceil(Math.sqrt(totalChars * 2.3));
-      return Math.min(22, Math.max(10, maxLen + 2, areaBased));
+      const areaBased = Math.ceil(Math.sqrt(totalChars * 3.1));
+      return Math.min(22, Math.max(12, maxLen + 3, areaBased));
     }
 
     function shuffle(arr) {
@@ -391,15 +329,25 @@
       return arr;
     }
 
+    function countNeighbors(grid, r, c, size) {
+      let n = 0;
+      for (let dr = -1; dr <= 1; dr++) {
+        for (let dc = -1; dc <= 1; dc++) {
+          if (dr === 0 && dc === 0) continue;
+          const nr = r + dr, nc = c + dc;
+          if (nr >= 0 && nr < size && nc >= 0 && nc < size && grid[nr][nc] !== '') n++;
+        }
+      }
+      return n;
+    }
+
     function solveGrid(words, size, dirs) {
       const sorted = [...words].sort((a, b) => b.length - a.length);
       let bestResult = null;
 
-      // Try up to 45 full board restarts so dense grids pack cleanly
-      for (let attempt = 0; attempt < 45; attempt++) {
+      for (let attempt = 0; attempt < 50; attempt++) {
         const grid = Array.from({ length: size }, () => Array(size).fill(''));
-        const solCells = new Set();
-        const placed = [];
+        const placements = [];
         const failed = [];
 
         for (const word of sorted) {
@@ -418,17 +366,23 @@
 
                 let ok = true;
                 let overlaps = 0;
+                let crowding = 0;
+
                 for (let i = 0; i < word.length; i++) {
-                  const cell = grid[r + dr * i][c + dc * i];
+                  const nr = r + dr * i;
+                  const nc = c + dc * i;
+                  const cell = grid[nr][nc];
                   if (cell !== '' && cell !== word[i]) {
                     ok = false;
                     break;
                   }
                   if (cell === word[i]) overlaps++;
+                  else crowding += countNeighbors(grid, nr, nc, size);
                 }
-                // Avoid hiding an entire short word completely inside an existing word
+
                 if (ok && overlaps < word.length) {
-                  candidates.push({ r, c, dr, dc, overlaps });
+                  const score = (overlaps === 1 ? -4 : overlaps * 10) + crowding;
+                  candidates.push({ r, c, dr, dc, endR, endC, score });
                 }
               }
             }
@@ -438,27 +392,28 @@
             failed.push(word);
           } else {
             shuffle(candidates);
-            // Light preference for occasional intersections while keeping layouts varied
-            candidates.sort((a, b) => (b.overlaps > 0 ? 1 : 0) - (a.overlaps > 0 ? 1 : 0));
-            const pick = candidates[Math.floor(Math.random() * Math.min(6, candidates.length))];
+            candidates.sort((a, b) => a.score - b.score);
+            const pick = candidates[Math.floor(Math.random() * Math.min(5, candidates.length))];
 
             for (let i = 0; i < word.length; i++) {
-              const nr = pick.r + pick.dr * i;
-              const nc = pick.c + pick.dc * i;
-              grid[nr][nc] = word[i];
-              solCells.add(`${nr},${nc}`);
+              grid[pick.r + pick.dr * i][pick.c + pick.dc * i] = word[i];
             }
-            placed.push(word);
+            placements.push({
+              word,
+              r1: pick.r,
+              c1: pick.c,
+              r2: pick.endR,
+              c2: pick.endC
+            });
           }
         }
 
-        if (!bestResult || placed.length > bestResult.placed.length) {
-          bestResult = { grid, solCells, placed, failed };
+        if (!bestResult || placements.length > bestResult.placements.length) {
+          bestResult = { grid, placements, failed };
         }
         if (failed.length === 0) break;
       }
 
-      // Fill remaining empty cells with random letters
       const alphabet = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ';
       for (let r = 0; r < size; r++) {
         for (let c = 0; c < size; c++) {
@@ -501,7 +456,7 @@
 
       const banner = document.getElementById('statusBanner');
       const total = currentState.words.length;
-      const placedCount = currentState.placed.length;
+      const placedCount = currentState.placements.length;
 
       if (currentState.failed.length === 0) {
         banner.className = 'status ok';
@@ -516,17 +471,54 @@
       }
 
       const table = document.getElementById('puzzleTable');
-      table.className = showKey ? 'puzzle-grid show-key' : 'puzzle-grid';
       let html = '';
       for (let r = 0; r < currentState.size; r++) {
         html += '<tr>';
         for (let c = 0; c < currentState.size; c++) {
-          const isSol = currentState.solCells.has(`${r},${c}`);
-          html += `<td class="${isSol ? 'sol' : ''}">${currentState.grid[r][c]}</td>`;
+          html += `<td>${currentState.grid[r][c]}</td>`;
         }
         html += '</tr>';
       }
       table.innerHTML = html;
+
+      // Draw hollow pill loop around each individual word
+      const svg = document.getElementById('keyOverlay');
+      svg.innerHTML = '';
+      if (showKey) {
+        const w = table.offsetWidth;
+        const h = table.offsetHeight;
+        svg.setAttribute('viewBox', `0 0 ${w} ${h}`);
+        const cellW = w / currentState.size;
+        const cellH = h / currentState.size;
+        const pillH = Math.min(cellW, cellH) * 0.74;
+
+        currentState.placements.forEach((p, idx) => {
+          const x1 = (p.c1 + 0.5) * cellW;
+          const y1 = (p.r1 + 0.5) * cellH;
+          const x2 = (p.c2 + 0.5) * cellW;
+          const y2 = (p.r2 + 0.5) * cellH;
+
+          const dist = Math.hypot(x2 - x1, y2 - y1);
+          const pillW = dist + pillH;
+          const mx = (x1 + x2) / 2;
+          const my = (y1 + y2) / 2;
+          const deg = (Math.atan2(y2 - y1, x2 - x1) * 180) / Math.PI;
+          const color = LOOP_COLORS[idx % LOOP_COLORS.length];
+
+          const rect = document.createElementNS('http://www.w3.org/2000/svg', 'rect');
+          rect.setAttribute('x', mx - pillW / 2);
+          rect.setAttribute('y', my - pillH / 2);
+          rect.setAttribute('width', pillW);
+          rect.setAttribute('height', pillH);
+          rect.setAttribute('rx', pillH / 2);
+          rect.setAttribute('ry', pillH / 2);
+          rect.setAttribute('transform', `rotate(${deg} ${mx} ${my})`);
+          rect.setAttribute('fill', 'none');
+          rect.setAttribute('stroke', color);
+          rect.setAttribute('stroke-width', '2');
+          svg.appendChild(rect);
+        });
+      }
 
       const failedSet = new Set(currentState.failed);
       const bank = document.getElementById('wordBank');
@@ -549,20 +541,47 @@
       renderPreview();
     }
 
+    // Draws a crisp hollow capsule loop around a word in jsPDF (works for all 8 directions)
+    function drawPDFWordLoop(doc, x1, y1, x2, y2, radius) {
+      const theta = Math.atan2(y2 - y1, x2 - x1);
+      const px = -Math.sin(theta) * radius;
+      const py = Math.cos(theta) * radius;
+
+      // Two parallel side lines
+      doc.line(x1 + px, y1 + py, x2 + px, y2 + py);
+      doc.line(x1 - px, y1 - py, x2 - px, y2 - py);
+
+      // Semicircular end caps
+      const steps = 12;
+      for (let i = 0; i < steps; i++) {
+        const a1 = theta + Math.PI / 2 + (Math.PI * i) / steps;
+        const a2 = theta + Math.PI / 2 + (Math.PI * (i + 1)) / steps;
+        doc.line(
+          x1 + Math.cos(a1) * radius, y1 + Math.sin(a1) * radius,
+          x1 + Math.cos(a2) * radius, y1 + Math.sin(a2) * radius
+        );
+
+        const b1 = theta - Math.PI / 2 + (Math.PI * i) / steps;
+        const b2 = theta - Math.PI / 2 + (Math.PI * (i + 1)) / steps;
+        doc.line(
+          x2 + Math.cos(b1) * radius, y2 + Math.sin(b1) * radius,
+          x2 + Math.cos(b2) * radius, y2 + Math.sin(b2) * radius
+        );
+      }
+    }
+
     function drawPDFPage(doc, isAnswerKey) {
-      const pageW = 210; // A4 width in mm
+      const pageW = 210;
       const margin = 16;
-      const { title, size, grid, solCells, words, failed } = currentState;
+      const { title, size, grid, placements, words, failed } = currentState;
       const failedSet = new Set(failed);
       const activeWords = words.filter(w => !failedSet.has(w));
 
-      // Header
       doc.setFont('helvetica', 'bold');
       doc.setFontSize(18);
       doc.setTextColor(20, 20, 20);
       doc.text(isAnswerKey ? `${title} — ANSWER KEY` : title, pageW / 2, 20, { align: 'center' });
 
-      // Calculate grid dimensions to leave plenty of room for word bank below
       const rowsNeeded = Math.ceil(activeWords.length / 3);
       const wordBankHeight = Math.max(30, rowsNeeded * 7 + 16);
       const maxGridSpace = Math.min(pageW - margin * 2, 297 - 32 - wordBankHeight);
@@ -571,26 +590,25 @@
       const startX = (pageW - gridTotalW) / 2;
       const startY = 28;
 
-      // Draw cells
+      // Grid lines
+      doc.setDrawColor(215, 220, 228);
+      doc.setLineWidth(0.2);
+      for (let r = 0; r < size; r++) {
+        for (let c = 0; c < size; c++) {
+          doc.rect(startX + c * cellSize, startY + r * cellSize, cellSize, cellSize, 'S');
+        }
+      }
+
+      // Letters
       const fontSize = Math.max(8, Math.min(16, cellSize * 1.9));
       doc.setFont('courier', 'bold');
       doc.setFontSize(fontSize);
+      doc.setTextColor(20, 20, 20);
 
       for (let r = 0; r < size; r++) {
         for (let c = 0; c < size; c++) {
           const x = startX + c * cellSize;
           const y = startY + r * cellSize;
-
-          if (isAnswerKey && solCells.has(`${r},${c}`)) {
-            doc.setFillColor(253, 230, 138); // Soft warm highlight
-            doc.rect(x, y, cellSize, cellSize, 'F');
-          }
-
-          doc.setDrawColor(215, 220, 228);
-          doc.setLineWidth(0.2);
-          doc.rect(x, y, cellSize, cellSize, 'S');
-
-          doc.setTextColor(20, 20, 20);
           doc.text(
             grid[r][c],
             x + cellSize / 2,
@@ -598,6 +616,20 @@
             { align: 'center' }
           );
         }
+      }
+
+      // Hollow circled loops around each word on the Answer Key
+      if (isAnswerKey) {
+        doc.setLineWidth(0.55);
+        placements.forEach((p, idx) => {
+          const [rCol, gCol, bCol] = LOOP_RGB[idx % LOOP_RGB.length];
+          doc.setDrawColor(rCol, gCol, bCol);
+          const x1 = startX + (p.c1 + 0.5) * cellSize;
+          const y1 = startY + (p.r1 + 0.5) * cellSize;
+          const x2 = startX + (p.c2 + 0.5) * cellSize;
+          const y2 = startY + (p.r2 + 0.5) * cellSize;
+          drawPDFWordLoop(doc, x1, y1, x2, y2, cellSize * 0.36);
+        });
       }
 
       // Outer border
@@ -650,17 +682,15 @@
             await navigator.share({ files: [file], title: currentState.title });
             return;
           } catch (err) {
-            if (err.name === 'AbortError') return; // User closed share sheet
+            if (err.name === 'AbortError') return;
           }
         }
       }
 
-      // Fallback / "Open PDF in Tab" for iOS Chrome native viewer + SAVE prompt
       const blobUrl = URL.createObjectURL(pdfBlob);
       window.open(blobUrl, '_blank');
     }
 
-    // Generate default sample on load
     window.addEventListener('DOMContentLoaded', () => buildPuzzle());
   </script>
 </body>
